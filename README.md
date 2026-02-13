@@ -47,7 +47,7 @@ README: Este documento proporcionará una descripción general del proyecto, inc
 
 
 Modelo de consultas para Readme:
-
+![alt text](image.png)
 
 
 # Consultas
@@ -59,8 +59,10 @@ Modelo de consultas para Readme:
 
 
 ```sql
-
-
+SELECT medicos,
+    (select COUNT(*)
+    from pacientes p where c.idPaciente= c.idPaciente) as pacientes_por_medico
+from  citas c
 
 ```
 
